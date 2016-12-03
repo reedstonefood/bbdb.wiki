@@ -1,3 +1,5 @@
 Welcome to the BBDB wiki!
 
-There will be a page on interpreting block dice.
+- [[Interpreting block dice|Interpreting block dice]]
+- Why the dice analysis in BBDB is [[better than BBM|Dice analysis]]
+- [[Known issues with the dice analysis]]
